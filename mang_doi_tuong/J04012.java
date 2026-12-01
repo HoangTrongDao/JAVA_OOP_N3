@@ -50,7 +50,7 @@ class TC{
     }
     public void nhap(Scanner sc){
         ten = sc.nextLine().trim();
-        luong = Long.parseLong(sc.nextLine().trim());
+        luong = Long.parseLong(sc.nextLine().trim())    ;
         cong = Long.parseLong(sc.nextLine().trim());
         chucvu = sc.nextLine().trim();
     }
